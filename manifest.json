@@ -1,0 +1,20 @@
+[
+  {
+    "category": "General",
+    "guid": "b2a63e62-0ac5-4575-9ad2-2c7534ccb83d",
+    "name": "SkipMe.db",
+    "description": "Retrieves crowd-sourced segment timestamps from the SkipMe.db API.",
+    "owner": "intro-skipper",
+    "overview": "Downloads crowd-sourced intro, recap, credits, and preview timestamps from SkipMe.db.",
+    "versions": [
+      {
+        "checksum": "REPLACE_WITH_MD5_OF_ZIP",
+        "changelog": "Initial release for Jellyfin 12.",
+        "targetAbi": "12.0.0.0",
+        "sourceUrl": "https://github.com/intro-skipper/skipme.db-plugin/releases/download/v0.2.6.0/SkipMe.db-plugin-v0.2.6.0.zip",
+        "timestamp": "2026-11-30T00:00:00Z",
+        "version": "0.2.6.0"
+      }
+    ]
+  }
+]
